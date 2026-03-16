@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HabitKeeper - Functional Habit Reminder</title>
+    <meta name="description" content="A functional and beautiful daily habit reminder application.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="background-elements">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <div class="container">
+        <header>
+            <h1>HabitKeeper</h1>
+            <p>Track your daily goals effortlessly</p>
+        </header>
+
+        <main>
+            <form id="habit-form" class="glass-panel">
+                <input type="text" id="habit-input" placeholder="What habit do you want to track? (e.g., Drink Water)" required autocomplete="off">
+                <button type="submit" id="add-btn">
+                    <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                        <line x1="12" y1="5" x2="12" y2="19"></line>
+                        <line x1="5" y1="12" x2="19" y2="12"></line>
+                    </svg>
+                    <span>Add</span>
+                </button>
+            </form>
+
+            <div class="stats-container glass-panel">
+                <div class="stat-box">
+                    <span class="stat-label">Total Habits</span>
+                    <span class="stat-value" id="total-stat">0</span>
+                </div>
+                <div class="stat-box">
+                    <span class="stat-label">Completed</span>
+                    <span class="stat-value" id="completed-stat">0</span>
+                </div>
+                <div class="stat-box">
+                    <span class="stat-label">Pending</span>
+                    <span class="stat-value" id="pending-stat">0</span>
+                </div>
+            </div>
+
+            <div class="habits-section">
+                <h2>Your Habits</h2>
+                <ul id="habit-list" class="habit-list">
+                    <!-- Habit items will be inserted here dynamically -->
+                </ul>
+                
+                <div id="empty-state" class="empty-state">
+                    <div class="empty-icon">🌱</div>
+                    <h3>No habits yet</h3>
+                    <p>Start your journey by adding a habit above.</p>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
